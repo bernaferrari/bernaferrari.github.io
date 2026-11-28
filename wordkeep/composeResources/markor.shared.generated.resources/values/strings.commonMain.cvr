@@ -42,6 +42,12 @@ string|code_hint|Ly8gY29kZQ==
 string|code|Q29kZQ==
 string|color|Q29sb3I=
 string|commands_label|Q29tbWFuZHM=
+string|conflict_detected_message_with_copy|VGhpcyBub3RlIHdhcyBtb2RpZmllZCBvdXRzaWRlIFdvcmRrZWVwLiBZb3VyIGNoYW5nZXMgd2VyZSBiYWNrZWQgdXAgdG8gJTEkcy4=
+string|conflict_detected_message|VGhpcyBub3RlIHdhcyBtb2RpZmllZCBvdXRzaWRlIFdvcmRrZWVwLiBDaG9vc2UgaG93IHRvIGtlZXAgeW91ciB3b3JrLg==
+string|conflict_detected_title|RXh0ZXJuYWwgY2hhbmdlcyBkZXRlY3RlZA==
+string|conflict_keep_both|S2VlcCBib3Ro
+string|conflict_load_external|TG9hZCBleHRlcm5hbA==
+string|conflict_overwrite|T3ZlcndyaXRl
 string|copy_to_clipboard_description|Q29weSBjb250ZW50IHRvIGNsaXBib2FyZA==
 string|copy_to_clipboard_label|Q29weSB0byBDbGlwYm9hcmQ=
 string|copy_to_clipboard|Q29weSB0byBDbGlwYm9hcmQ=
@@ -212,6 +218,7 @@ string|rename|UmVuYW1l
 string|replace_with_hint|UmVwbGFjZSB3aXRo4oCm
 string|replace|UmVwbGFjZQ==
 string|restore|UmVzdG9yZQ==
+string|saved_metadata_pending|U2F2ZWQgbm90ZSAoaW5kZXggd2lsbCBzeW5jIHNob3J0bHkp
 string|saved|U2F2ZWQ=
 string|save|U2F2ZQ==
 string|search_notes_label|U2VhcmNoIG5vdGVz

@@ -16,6 +16,8 @@ string|about_story|TyBDYWxjdWxhIG5hc2NldSBkbyBDYWxjdWxhdG9yKyssIGEgY2FsY3VsYWRvc
 string|about_tagline|RGVzbGl6ZSB1bWEgdGVjbGEuIEdhbmhlIHVtYSBmdW7Dp8Ojby4=
 string|accessibility_back|Vm9sdGFy
 string|accessibility_more_options|TWFpcyBvcMOnw7Vlcw==
+string|angle_degrees|REVH
+string|angle_radians|UkFE
 string|angle_toggle_description|VW5pZGFkZSBkZSDDom5ndWxvLCB0b3F1ZSBwYXJhIGFsdGVybmFy
 string|app_name|Q2FsY3VsYQ==
 string|cancel|Q2FuY2VsYXI=
@@ -75,7 +77,9 @@ string|customize_tap|VG9jYXIgZW0gJTEkcw==
 string|error_divide_by_zero|TsOjbyDDqSBwb3Nzw612ZWwgZGl2aWRpciBwb3IgemVybw==
 string|error_domain|SW5kZWZpbmlkbyBwYXJhIGVzdGUgdmFsb3I=
 string|error_overflow|TsO6bWVybyBncmFuZGUgZGVtYWlz
+string|error_precision_limit|TyBjw6FsY3VsbyBwcmVjaXNhIGRlIG1haXMgcHJlY2lzw6Nv
 string|error_syntax|RXhwcmVzc8OjbyBpbmNvbXBsZXRh
+string|error_time_limit|TyBjw6FsY3VsbyBkZW1vcm91IGRlbWFpcw==
 string|function_cancel|Q2FuY2VsYXI=
 string|function_layer_description|RnVuw6fDtWVzLiBUb3F1ZSBwYXJhIHVtYSwgdG9xdWUgZGUgbm92byBvdSBzZWd1cmUgcGFyYSBtYW50ZXI=
 string|function_name_rule|RGUgMiBhIDggbGV0cmFzIG1pbsO6c2N1bGFzLCBzZW0gcmVwZXRpciBub21lcyBkbyBhcHA=
@@ -144,6 +148,7 @@ string|menu_statistics|RXN0YXTDrXN0aWNh
 string|menu_unit_converter|Q29udmVyc29yIGRlIHVuaWRhZGVz
 string|menu_usage|U2V1IENhbGN1bGE=
 string|more_options|TWFpcyBvcMOnw7Vlcw==
+string|more_result_digits|TWFpcyBkw61naXRvcw==
 string|palette_amber|w4JtYmFy
 string|palette_blue|QXp1bA==
 string|palette_graphite|R3JhZml0ZQ==
@@ -209,13 +214,15 @@ string|settings_reduce_motion_description|VHJhbnNpw6fDtWVzIHNpbXBsZXMgZW0gdmV6IG
 string|settings_reduce_motion|UmVkdXppciBtb3ZpbWVudG8=
 string|settings_separator_example|RXhpYmlkbyBjb21vICUxJHM=
 string|settings_separator_region|UmVnacOjbw==
-string|settings_show_tape_description|TWFudGVyIGEgZml0YSBhY2ltYSBkbyByZXN1bHRhZG8=
+string|settings_show_tape_description|TW9zdHJhciBvIGhpc3TDs3JpY28gZGUgY8OhbGN1bG9zIGFjaW1hIGRvIHJlc3VsdGFkbw==
 string|settings_show_tape|TW9zdHJhciBjw6FsY3Vsb3MgcmVjZW50ZXM=
 string|settings_sounds_description|VW0gY2xpcXVlIHN1YXZlIGEgY2FkYSB0b3F1ZQ==
 string|settings_sounds|U29ucyBkYXMgdGVjbGFz
 string|settings_theme|VGVtYQ==
 string|settings_title|Q29uZmlndXJhw6fDtWVz
 string|settings_version|VmVyc8OjbyAlMSRz
+string|show_decimal_result|TW9zdHJhciB2YWxvciBkZWNpbWFs
+string|show_exact_result|TW9zdHJhciB2YWxvciBleGF0bw==
 string|show_history|TW9zdHJhciBoaXN0w7NyaWNv
 string|show_keypad|TW9zdHJhciB0ZWNsYWRv
 string|stats_add|QWRpY2lvbmFy
