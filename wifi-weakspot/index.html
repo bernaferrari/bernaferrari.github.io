@@ -2,9 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>html, body { margin: 0; height: 100%; overflow: hidden; background: #e6e6f0; }</style>
-    <script type="application/javascript" src="wifiweakspot-demo.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#e6e6f0">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121318">
+    <style>
+        html, body { margin: 0; height: 100%; height: 100dvh; overflow: hidden; background: #e6e6f0; }
+        @media (prefers-color-scheme: dark) { html, body { background: #121318; } }
+    </style>
+    <script type="application/javascript" src="wifiweakspot-demo.js" defer></script>
     <title>WiFi Weakspot | Browser demo</title>
     <link rel="canonical" href="https://bernaferrari.github.io/wifi-weakspot/">
     <link rel="icon" href="../showcase/wifi-weakspot/favicon.png" type="image/png" sizes="32x32">
@@ -15,7 +21,6 @@
     <meta name="twitter:description" content="Compare channels and explore a room-by-room signal map using simulated Wi-Fi readings.">
     <meta name="twitter:image" content="https://bernaferrari.github.io/showcase/wifi-weakspot/social.jpg">
     <meta name="twitter:image:alt" content="WiFi Weakspot channel graphs across 2.4, 5, and 6 GHz">
-    <meta name="theme-color" content="#dceef5">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Bernardo Ferrari’s app demos">
     <meta property="og:title" content="WiFi Weakspot | Browser demo">
