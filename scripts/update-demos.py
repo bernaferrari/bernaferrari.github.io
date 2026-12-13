@@ -113,6 +113,7 @@ def update(app, dry_run):
             command += ["--license", source / "LICENSE"]
         subprocess.run(command, check=True)
         for destination, data in showcase_assets.items():
+            destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_bytes(data)
         print(f"{slug}: imported {revision[:12]}", flush=True)
 

@@ -66,7 +66,7 @@ string|customize_default|6buY6K6k77yaJTEkcw==
 string|customize_export|5a+85Ye6
 string|customize_flick_down|5ZyoICUxJHMg5LiK5ZCR5LiL5ruR
 string|customize_flick_up|5ZyoICUxJHMg5LiK5ZCR5LiK5ruR
-string|customize_hint|54K55oyJ5oyJ6ZSu6YCJ5oup5a6D55qE5Yqf6IO977yM5oiW54K55oyJ5LiK5LiL55qE5qCH562+6YCJ5oup5ruR5Yqo5Yqf6IO944CC
+string|customize_hint|6L2754K55oyJ6ZSu77yM5pu05pS56L2754K55ZKM5ruR5Yqo5pON5L2c44CC
 string|customize_import_failed|6L+Z55yL6LW35p2l5LiN5YOPIENhbGN1bGEg5biD5bGA44CC
 string|customize_import_hint|57KY6LS05LuOIENhbGN1bGEg5a+85Ye655qE5biD5bGA
 string|customize_import_title|5a+85YWl5biD5bGA
@@ -87,11 +87,14 @@ string|function_name|5ZCN56ew
 string|function_new|5paw5bu65Ye95pWw
 string|function_save|5L+d5a2Y
 string|functions_empty|6Ieq5bex5YaZ5LiA5Liq77yM5L6L5aaCIHRpcCh4KSA9IHjDlzAuMTjvvIznhLblkI7lg48gc2luIOS4gOagt+S9v+eUqOOAgg==
+string|gesture_dismiss_tip|5YWz6Zet6L275omr5o+Q56S6
 string|gesture_help_body|5ZCR5LiK5ruR5Yqo5L2/55So5LiK5pa55Yqf6IO977yM5ZCR5LiL5ruR5Yqo5L2/55So5LiL5pa55Yqf6IO944CC6ZW/5oyJ5Y+v5YWI5p+l55yL5Lik56eN5Yqf6IO944CCCgrlnKjooajovr7lvI/ovpPlhaXmqKHlvI/kuIvvvIzlnKjliKDpmaTplK7kuIrlkJHkuIrmu5Hliqjlj6/mkqTplIDnvJbovpHvvIzlkJHkuIvmu5Hliqjlj6/ph43lgZrjgIIKCueCueaMiee7k+aenOmihOiniOS7peehruiupOOAguWPjOWHu+ihqOi+vuW8j+mAieaLqeaWh+acrO+8jOeEtuWQjuW6lOeUqOWHveaVsOaIluaLrOWPt+OAggoK5Zyo6K6+572u5Lit6YCJ5oup5qCH562+77yM5Y2z5Y+v5pi+56S65Lik5Liq5pa55ZCR55qE5Yqf6IO944CC5oKo6ZqP5pe25Y+v5Lul5LuO6K6+572u6YeN5paw5omT5byA5pys5oyH5Y2X44CC
 string|gesture_help_done|55+l6YGT5LqG
-string|gesture_help_hint|6ZW/5oyJ5oyJ6ZSu5Y+v5p+l55yL5YW25Yqf6IO944CC
 string|gesture_help_title|5oyJ6ZSu5omL5Yq/
+string|gesture_keyboard_shortcuts|5L2/55So5a6e5L2T6ZSu55uY5pe277yM5bCG54Sm54K556e75Yiw5oyJ6ZSu77yM54S25ZCO5oyJIFNoaWZ0ICsg4oaRIOaIliBTaGlmdCArIOKGkyDkvb/nlKjlpIfnlKjlip/og73jgII=
+string|gesture_try_constants|5ZCR5LiK6L275omrIDYg6ZSu6L6T5YWlIM+A77yM5ZCR5LiL6L275omr6L6T5YWlIGU=
 string|graph_add|5re75Yqg5Ye95pWw
+string|graph_adjust_parameters|6LCD5pW05Y+C5pWw
 string|graph_delete|5Yig6Zmk
 string|graph_examples_full|56e76Zmk5LiA5p2h5puy57q/5Y2z5Y+v5re75Yqg56S65L6L44CC
 string|graph_examples|5Zu+5b2i56S65L6L
@@ -116,6 +119,7 @@ string|graph_share|5YiG5Lqr5Zu+6KGo
 string|graph_title|5Zu+6KGo
 string|graph_type_hint|6L6T5YWl5YWz5LqOIHgg55qE5Ye95pWw
 string|graph_unpin|5Y+W5raI572u6aG2
+string|hide_keypad|6ZqQ6JeP6ZSu55uY
 string|history_cleared|5bey5riF6Zmk5Y6G5Y+y6K6w5b2V
 string|history_clear|5riF6Zmk
 string|history_deleted|5bey5Yig6Zmk566X5byP
@@ -162,6 +166,7 @@ string|palette_wallpaper|5aOB57q4
 string|programmer_bit_description|56ysICUxJGQg5L2N77yaJTIkZA==
 string|programmer_bit_view|5L2N
 string|programmer_bits|JTEkZCDkvY0=
+string|programmer_edit_bits|57yW6L6R5L2N
 string|programmer_hide_bits|6ZqQ6JeP5L2N
 string|programmer_rotate_left|5b6q546v5bem56e7
 string|programmer_rotate_right|5b6q546v5Y+z56e7
@@ -185,6 +190,7 @@ string|settings_customize_keys|6Ieq5a6a5LmJ5oyJ6ZSu
 string|settings_decimal_places|5bCP5pWw5L2N5pWw
 string|settings_decimal_separator|5pWw5a2X5qC85byP
 string|settings_decimals_full|5YWo6YOo
+string|settings_default_tools|6buY6K6k5bel5YW3
 string|settings_degrees|6KeS5bqm
 string|settings_entry_algebraic_summary|5oyJ5Lmm5YaZ6aG65bqP6L6T5YWl
 string|settings_entry_algebraic|5Luj5pWw
@@ -209,6 +215,7 @@ string|settings_notation_normal|5bi46KeE
 string|settings_notation_sci|56eR5a2m
 string|settings_notation|6K6w5pWw5rOV
 string|settings_numbers|5pWw5a2X
+string|settings_pinned_tool|5Zu65a6a55qE5bel5YW3
 string|settings_radians|5byn5bqm
 string|settings_reduce_motion_description|55So566A5Y2V5reh5YWl5reh5Ye65Luj5pu/57+76L2s5ZKM5by56Lez
 string|settings_reduce_motion|5YeP5byx5Yqo5oCB5pWI5p6c
@@ -221,6 +228,7 @@ string|settings_sounds|5oyJ6ZSu6Z+z
 string|settings_theme|5Li76aKY
 string|settings_title|6K6+572u
 string|settings_version|54mI5pysICUxJHM=
+string|share_failed|5peg5rOV5YiG5Lqr77yM6K+36YeN6K+V44CC
 string|show_decimal_result|5pi+56S65bCP5pWw
 string|show_exact_result|5pi+56S657K+56Gu5YC8
 string|show_history|5pi+56S65Y6G5Y+y6K6w5b2V
@@ -233,9 +241,11 @@ string|stats_max|5pyA5aSn5YC8
 string|stats_mean|5bmz5Z2H5YC8
 string|stats_median|5Lit5L2N5pWw
 string|stats_min|5pyA5bCP5YC8
+string|stats_removed|5bey56e76Zmk5pWw5YC8
 string|stats_sd_population|z4Mg5oC75L2T
 string|stats_sd_sample|cyDmoLfmnKw=
 string|stats_sum|5oC75ZKM
+string|storage_warning|5a2Y5YKo56m66Ze05LiN5Y+v55So44CC5YWz6ZetIENhbGN1bGEg5pe277yM5pu05pS55Y+v6IO95Lya5Lii5aSx44CC
 string|style_balanced|5Z2H6KGh
 string|style_muted|5p+U5ZKM
 string|style_playful|5rS75rO8

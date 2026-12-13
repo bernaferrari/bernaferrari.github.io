@@ -91,6 +91,7 @@ These four demos use sample data so you can explore Android tools without device
 
 ### More Flutter projects
 
+- [Color Press](https://bernaferrari.github.io/color-press/) · [Source](https://github.com/bernaferrari/color-press) · [Deployed SHA](color-press/source-commit.txt)
 - [Color Studio](https://bernaferrari.github.io/color-studio/)
 - [Color Blindness Simulator](https://bernaferrari.github.io/ColorBlindnessFlutter/) · [Source](https://github.com/bernaferrari/ColorBlindnessFlutter) · [Deployed SHA](ColorBlindnessFlutter/source-commit.txt)
 - [Diagonal Wipe Icon for Flutter](https://bernaferrari.github.io/diagonal-wipe-icon-flutter/)

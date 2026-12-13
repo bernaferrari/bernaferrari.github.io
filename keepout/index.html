@@ -47,7 +47,10 @@
             letter-spacing: 0.02em;
             opacity: 0.9;
         }
-    </style>
+        @media (prefers-reduced-motion: reduce) {
+            .spinner { animation: none; }
+        }
+</style>
     <title>Keepout | Browser demo</title>
     <link rel="canonical" href="https://bernaferrari.github.io/keepout/">
     <link rel="icon" href="../showcase/keepout/favicon.png" type="image/png" sizes="32x32">

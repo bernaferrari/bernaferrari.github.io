@@ -66,7 +66,7 @@ string|customize_default|RGVmYXVsdDogJTEkcw==
 string|customize_export|RXhwb3J0
 string|customize_flick_down|RmxpY2sgZG93biBvbiAlMSRz
 string|customize_flick_up|RmxpY2sgdXAgb24gJTEkcw==
-string|customize_hint|VGFwIGEga2V5IHRvIGNob29zZSB3aGF0IGl0IGRvZXMsIG9yIGEgdGFnIGFib3ZlIG9yIGJlbG93IGl0IGZvciBpdHMgZmxpY2tzLg==
+string|customize_hint|VGFwIGEga2V5IHRvIGNoYW5nZSBpdHMgdGFwIGFuZCBmbGljayBhY3Rpb25zLg==
 string|customize_import_failed|VGhhdCBkb2VzbuKAmXQgbG9vayBsaWtlIGEgQ2FsY3VsYSBsYXlvdXQu
 string|customize_import_hint|UGFzdGUgYSBsYXlvdXQgZXhwb3J0ZWQgZnJvbSBDYWxjdWxh
 string|customize_import_title|SW1wb3J0IGEgbGF5b3V0
@@ -87,11 +87,14 @@ string|function_name|TmFtZQ==
 string|function_new|TmV3IGZ1bmN0aW9u
 string|function_save|U2F2ZQ==
 string|functions_empty|V3JpdGUgeW91ciBvd24sIGxpa2UgdGlwKHgpID0geMOXMC4xOCwgdGhlbiB1c2UgaXQgbGlrZSBzaW4u
+string|gesture_dismiss_tip|RGlzbWlzcyBmbGljayB0aXA=
 string|gesture_help_body|RmxpY2sgYSBrZXkgdXAgZm9yIGl0cyB1cHBlciBmdW5jdGlvbiwgb3IgZG93biBmb3IgaXRzIGxvd2VyIGZ1bmN0aW9uLiBIb2xkIGl0IHRvIHJldmVhbCBib3RoIGJlZm9yZSBjaG9vc2luZy4KCkZsaWNrIGJhY2tzcGFjZSB1cCB0byB1bmRvIGFuIGVkaXQsIG9yIGRvd24gdG8gcmVkby4gVGhlc2Ugc2hvcnRjdXRzIGFwcGx5IHRvIHN0YW5kYXJkIGV4cHJlc3Npb24gZW50cnkuCgpUYXAgdGhlIGFuc3dlciBwcmV2aWV3IHRvIGFjY2VwdCBpdC4gRG91YmxlLXRhcCB0aGUgZXhwcmVzc2lvbiB0byBzZWxlY3QgdGV4dCwgdGhlbiB1c2UgYSBmdW5jdGlvbiBvciBwYXJlbnRoZXNlcyBvbiB0aGF0IHNlbGVjdGlvbi4KCkNob29zZSBMYWJlbHMgaW4gU2V0dGluZ3MgdG8gc2VlIGJvdGggZmxpY2sgZGlyZWN0aW9ucy4gWW91IGNhbiByZW9wZW4gdGhpcyBndWlkZSBmcm9tIFNldHRpbmdzIGF0IGFueSB0aW1lLg==
 string|gesture_help_done|R290IGl0
-string|gesture_help_hint|SG9sZCBhIGtleSB0byBzZWUgaXRzIGZ1bmN0aW9ucy4=
 string|gesture_help_title|S2V5IGdlc3R1cmVz
+string|gesture_keyboard_shortcuts|V2l0aCBhIGhhcmR3YXJlIGtleWJvYXJkLCBmb2N1cyBhIGtleSBhbmQgcHJlc3MgU2hpZnQgKyDihpEgb3IgU2hpZnQgKyDihpMgZm9yIGl0cyBhbHRlcm5hdGUgZnVuY3Rpb24u
+string|gesture_try_constants|RmxpY2sgNiB1cCBmb3Igz4Agb3IgZG93biBmb3IgZQ==
 string|graph_add|QWRkIGZ1bmN0aW9u
+string|graph_adjust_parameters|QWRqdXN0IHBhcmFtZXRlcnM=
 string|graph_delete|RGVsZXRl
 string|graph_examples_full|UmVtb3ZlIGEgY3VydmUgdG8gYWRkIGFuIGV4YW1wbGUu
 string|graph_examples|R3JhcGggZXhhbXBsZXM=
@@ -116,6 +119,7 @@ string|graph_share|U2hhcmUgZ3JhcGg=
 string|graph_title|R3JhcGg=
 string|graph_type_hint|dHlwZSBhIGZ1bmN0aW9uIG9mIHg=
 string|graph_unpin|VW5waW4=
+string|hide_keypad|SGlkZSBrZXlwYWQ=
 string|history_cleared|SGlzdG9yeSBjbGVhcmVk
 string|history_clear|Q2xlYXI=
 string|history_deleted|Q2FsY3VsYXRpb24gZGVsZXRlZA==
@@ -162,6 +166,7 @@ string|palette_wallpaper|V2FsbHBhcGVy
 string|programmer_bit_description|Qml0ICUxJGQ6ICUyJGQ=
 string|programmer_bit_view|Qml0cw==
 string|programmer_bits|JTEkZC1iaXQ=
+string|programmer_edit_bits|RWRpdCBiaXRz
 string|programmer_hide_bits|SGlkZSBiaXRz
 string|programmer_rotate_left|Um90YXRlIGxlZnQ=
 string|programmer_rotate_right|Um90YXRlIHJpZ2h0
@@ -185,6 +190,7 @@ string|settings_customize_keys|Q3VzdG9taXplIGtleXM=
 string|settings_decimal_places|RGVjaW1hbCBwbGFjZXM=
 string|settings_decimal_separator|TnVtYmVyIGZvcm1hdA==
 string|settings_decimals_full|RnVsbA==
+string|settings_default_tools|RGVmYXVsdCB0b29scw==
 string|settings_degrees|RGVncmVlcw==
 string|settings_entry_algebraic_summary|VHlwZSBpdCB0aGUgd2F5IGl0J3Mgd3JpdHRlbg==
 string|settings_entry_algebraic|QWxnZWJyYWlj
@@ -209,6 +215,7 @@ string|settings_notation_normal|Tm9ybWFs
 string|settings_notation_sci|U2Np
 string|settings_notation|Tm90YXRpb24=
 string|settings_numbers|TnVtYmVycw==
+string|settings_pinned_tool|UGlubmVkIHRvb2w=
 string|settings_radians|UmFkaWFucw==
 string|settings_reduce_motion_description|U2ltcGxlIGZhZGVzIGluc3RlYWQgb2YgZmxpcHMgYW5kIHNwcmluZ3M=
 string|settings_reduce_motion|UmVkdWNlIG1vdGlvbg==
@@ -221,6 +228,7 @@ string|settings_sounds|S2V5IHNvdW5kcw==
 string|settings_theme|VGhlbWU=
 string|settings_title|U2V0dGluZ3M=
 string|settings_version|VmVyc2lvbiAlMSRz
+string|share_failed|Q291bGRu4oCZdCBzaGFyZS4gUGxlYXNlIHRyeSBhZ2Fpbi4=
 string|show_decimal_result|U2hvdyBkZWNpbWFs
 string|show_exact_result|U2hvdyBleGFjdCBmb3Jt
 string|show_history|U2hvdyBoaXN0b3J5
@@ -233,9 +241,11 @@ string|stats_max|TWF4
 string|stats_mean|TWVhbg==
 string|stats_median|TWVkaWFu
 string|stats_min|TWlu
+string|stats_removed|VmFsdWVzIHJlbW92ZWQ=
 string|stats_sd_population|z4MgcG9wdWxhdGlvbg==
 string|stats_sd_sample|cyBzYW1wbGU=
 string|stats_sum|U3Vt
+string|storage_warning|U3RvcmFnZSB1bmF2YWlsYWJsZS4gQ2hhbmdlcyBtYXkgYmUgbG9zdCB3aGVuIHlvdSBjbG9zZSBDYWxjdWxhLg==
 string|style_balanced|QmFsYW5jZWQ=
 string|style_muted|TXV0ZWQ=
 string|style_playful|UGxheWZ1bA==

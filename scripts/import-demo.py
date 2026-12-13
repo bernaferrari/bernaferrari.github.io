@@ -16,6 +16,7 @@ DEMOS = {
     "ColorBlindnessFlutter": ("flutter_bootstrap.js", False),
     "RandomColorScheme": ("flutter_bootstrap.js", False),
     "chroma-folio": ("flutter_bootstrap.js", False),
+    "color-press": ("flutter_bootstrap.js", False),
     "wordkeep": ("markor.js", True),
     "quietguard": ("netguard.js", True),
     "calcula": ("calculator.js", False),

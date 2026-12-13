@@ -84,6 +84,7 @@ string|heading_2_label|Q2FiZcOnYWxobyAy
 string|heading_3_description|Q2FiZcOnYWxobyBwZXF1ZW5v
 string|heading_3_label|Q2FiZcOnYWxobyAz
 string|headings_with_arg|Q2FiZcOnYWxob3M6ICUxJGQ=
+string|hide_formatting|T2N1bHRhciBvcMOnw7VlcyBhZGljaW9uYWlzIGRlIGZvcm1hdGHDp8Ojbw==
 string|horizontal_rule|TGluaGEgaG9yaXpvbnRhbA==
 string|image_description|RW1iZWJlciBpbWFnZW0=
 string|image_label|SW1hZ2Vt
@@ -178,6 +179,7 @@ string|share_with_images|UGFydGlsaGFyIGNvbSBpbWFnZW5z
 string|shared_storage|QXJtYXplbmFtZW50byBwYXJ0aWxoYWRv
 string|shared|UGFydGlsaGFkbw==
 string|share|UGFydGlsaGFy
+string|show_formatting|TW9zdHJhciBtYWlzIG9ww6fDtWVzIGRlIGZvcm1hdGHDp8Ojbw==
 string|size_utf8_with_arg|VGFtYW5obyAoVVRGLTgpOiAlMSRz
 string|some_items_not_deleted|QWxndW5zIGl0ZW5zIG7Do28gcHVkZXJhbSBzZXIgZWxpbWluYWRvcw==
 string|sort|T3JkZW5hcg==
@@ -189,6 +191,8 @@ string|storage_mode|TW9kbyBkZSBhcm1hemVuYW1lbnRv
 string|storage|QXJtYXplbmFtZW50bw==
 string|strikethrough_description|VGV4dG8gcmlzY2Fkbw==
 string|strikethrough_label|UmlzY2Fkbw==
+string|switch_notebook_storage_description|QWJyYSBvIGNhZGVybm8gZW0gJTEkcy4gTyBzZXUgY2FkZXJubyBhdHVhbCBlc3TDoSBlbSAlMiRzLg==
+string|switch_notebook_storage|TXVkYXIgZGUgY2FkZXJubw==
 string|switch_to_grid_view|TXVkYXIgcGFyYSB2aXN0YSBkZSBncmVsaGE=
 string|switch_to_list_view|TXVkYXIgcGFyYSB2aXN0YSBkZSBsaXN0YQ==
 string|tap_to_add_block|VG9xdWUgcGFyYSBhZGljaW9uYXIgdW0gYmxvY28=
@@ -202,6 +206,7 @@ string|theme_palette|UGFsZXRhIGRvIHRlbWE=
 string|title_label|VMOtdHVsbw==
 string|todo|VGFyZWZhcw==
 string|trash_emptied|TGl4byBlc3ZhemlhZG8=
+string|trash_entries_skipped|QWxndW5zIGl0ZW5zIGZpY2FyYW0gbm8gbGl4byBwb3JxdWUgbsOjbyBmb2kgcG9zc8OtdmVsIHZlcmlmaWPDoS1sb3Mgb3UgcmVtb3bDqi1sb3MgKCUxJGQpLg==
 string|trash_is_empty_description|T3MgZmljaGVpcm9zIGVsaW1pbmFkb3MgYXBhcmVjZXLDo28gYXF1aSBwb3IgMzAgZGlhcy4=
 string|trash_is_empty|TyBsaXhvIGVzdMOhIHZhemlv
 string|trash|TGl4bw==
