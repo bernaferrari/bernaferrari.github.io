@@ -22,7 +22,7 @@ string|cancel|Q2FuY2Vs
 string|change_logs|Q2hhbmdlIGxvZ3M=
 string|change_timeline|Q2hhbmdlIHRpbWVsaW5l
 string|clear_logs|Q2xlYXIgbG9ncw==
-string|clear|Q2xlYXI=
+string|clear|Q2xlYXIgc2VhcmNo
 string|close_sdk_details|Q2xvc2UgU0RLIGRldGFpbHM=
 string|color_style|Q29sb3Igc3R5bGU=
 string|contact_description|U2VuZCBmZWVkYmFjayBvciBhc2sgcXVlc3Rpb25z
@@ -39,7 +39,7 @@ string|enabled_weekly|RW5hYmxlZCDCtyB3ZWVrbHkgdXBkYXRlcw==
 string|error_loading_settings|RXJyb3IgbG9hZGluZyBzZXR0aW5ncw==
 string|error|RXJyb3I=
 string|every|RXZlcnk=
-string|export_data_description|RG93bmxvYWQgeW91ciBhcHAgZGF0YSBhcyBhIENTViBiYWNrdXA=
+string|export_data_description|RXhwb3J0IHZlcnNpb24gaGlzdG9yeSBhcyBDU1Y=
 string|export_data|RXhwb3J0IGRhdGE=
 string|failed_to_load_apps|RmFpbGVkIHRvIGxvYWQgYXBwcw==
 string|failed_to_load_logs|RmFpbGVkIHRvIGxvYWQgbG9ncw==
@@ -89,6 +89,9 @@ string|privacy|UHJpdmFjeQ==
 string|project|UHJvamVjdA==
 string|rate_app|UmF0ZSBvbiBHaXRIdWI=
 string|refresh|UmVmcmVzaA==
+string|restore_history_description|SW1wb3J0IGEgcHJldmlvdXNseSBleHBvcnRlZCBDU1Y=
+string|restore_history|UmVzdG9yZSBoaXN0b3J5
+string|restore|UmVzdG9yZQ==
 string|retry|UmV0cnk=
 string|room_failed|Um9vbSBmYWlsZWQ6ICVz
 string|save|U2F2ZQ==

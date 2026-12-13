@@ -45,6 +45,10 @@
             opacity: 0.9;
         }
         canvas { display: block; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .spinner { animation: none; }
+        }
     </style>
     <title>SDK Monitor | Browser demo</title>
     <link rel="canonical" href="https://bernaferrari.github.io/sdkmonitor/">
